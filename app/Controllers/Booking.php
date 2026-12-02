@@ -1,39 +1,35 @@
 <?php
 namespace App\Controllers;
+use App\Models\BookingController;
 
 class Booking extends BaseController
 {
-    public function index(){
-        if(! session()->get('isLoggedIn')){
-            return redirect()->to(site_url('auth/login'));
-        }
+    public function index()
+    {
+        $bookingModel = new BookingModel();
+        $username = session()->get('username');
 
-        $data = [
-            'username' => session() -> get('username'),
-            'bookings' => session() -> get('bookings') ?? [],
-        ];
+        $data['bookings'] = $bookingModel->where('username', $username)
+                                         ->orderBy('booking_date', 'DESC')
+                                         ->findAll();
         return view('booking/index', $data);
     }
 
-    public function store(){
-        if(! session()->get('isLoggedIn')){
-            return redirect() ->to(site_url('auth/login'));
-        }
-
-        $bookings = session()->get('bookings') ?? [];
-
-        $bookings[] = [
+    public function store()
+    {
+        $bookingModel = new BookingModel();
+        $bookingModel->save([
+            'username' => session()->get('username'),
             'title' => $this->request->getPost('title'),
-            'date' => $this->request->getPost('date'),
+            'booking_date' => $this->request->getPost('booking_date'),
             'notes' => $this->request->getPost('notes'),
-            'by' => session()->get('username'),
-            
-        ];
+            'status' => 'Pending',
+            'created_at' => date('Y-m-d H:i:s')
 
-        session()->set('bookings', $bookings);
-        return redirect()->to(site_url('bookings'))->with('success', 'Booking Successfully Created');
+        ]);
+
+        session()->setFlashdata('success', 'Tempahan anda berjaya dihantar.');
+        return redirect()->to('/bookings');
     }
-
-    
 }
 ?>
