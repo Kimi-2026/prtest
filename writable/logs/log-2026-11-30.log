@@ -1,0 +1,326 @@
+CRITICAL - 2026-11-30 05:41:38 --> Error: Class "App\Controller\BaseController" not found
+[Method: GET, Route: login]
+in APPPATH\Controllers\Auth.php on line 5.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\app\\Controllers\\Auth.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Auth')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Auth')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\App\\Controllers\\Auth')
+ 6 SYSTEMPATH\Router\Router.php(226): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(850): CodeIgniter\Router\Router->handle('login')
+ 8 SYSTEMPATH\CodeIgniter.php(462): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-30 05:43:25 --> Error: Class "App\Controller\BaseController" not found
+[Method: GET, Route: login]
+in APPPATH\Controllers\Auth.php on line 5.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\app\\Controllers\\Auth.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Auth')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Auth')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\App\\Controllers\\Auth')
+ 6 SYSTEMPATH\Router\Router.php(226): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(850): CodeIgniter\Router\Router->handle('login')
+ 8 SYSTEMPATH\CodeIgniter.php(462): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-30 05:44:28 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "auth/Login.php"
+[Method: GET, Route: login]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('auth/Login.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/Login', [], true)
+ 3 APPPATH\Controllers\Auth.php(9): view('auth/Login')
+ 4 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Auth->index()
+ 5 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-30 05:44:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "auth/login.php"
+[Method: GET, Route: login]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('auth/login.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/login', [], true)
+ 3 APPPATH\Controllers\Auth.php(9): view('auth/login')
+ 4 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Auth->index()
+ 5 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-30 05:47:33 --> ErrorException: Class CodeIgniter\Session\Handlers\BaseHandler implementing SessionHandlerInterface is missing the create_sid() method which will be required in PHP 9.0
+[Method: GET, Route: login]
+in SYSTEMPATH\Session\Handlers\BaseHandler.php on line 24.
+ 1 SYSTEMPATH\Session\Handlers\BaseHandler.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Class CodeIgniter\\Session\\Handlers\\BaseHandler implementing SessionHandlerInterface is missing the create_sid() method which will be required in PHP 9.0', 'C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php', 24)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('CodeIgniter\\Session\\Handlers\\BaseHandler')
+ 5 SYSTEMPATH\Session\Handlers\FileHandler.php(23): CodeIgniter\Autoloader\Autoloader->loadClass('CodeIgniter\\Session\\Handlers\\BaseHandler')
+ 6 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\FileHandler.php')
+ 7 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\FileHandler.php')
+ 8 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('CodeIgniter\\Session\\Handlers\\FileHandler')
+ 9 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('CodeIgniter\\Session\\Handlers\\FileHandler')
+10 SYSTEMPATH\Config\Services.php(694): class_exists('CodeIgniter\\Session\\Handlers\\FileHandler')
+11 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+12 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+13 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+14 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+15 SYSTEMPATH\Config\BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('session', [])
+16 SYSTEMPATH\Common.php(1095): CodeIgniter\Config\BaseService::get('session')
+17 SYSTEMPATH\Common.php(1068): service('session')
+18 APPPATH\Views\auth\login.php(8): session()
+19 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\testprci\\app\\Views\\auth\\login.php')
+20 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+21 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/login', [], true)
+22 APPPATH\Controllers\Auth.php(9): view('auth/login')
+23 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Auth->index()
+24 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+25 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+26 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+27 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+28 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-30 05:49:37 --> ErrorException: Class CodeIgniter\Session\Handlers\BaseHandler implementing SessionHandlerInterface is missing the create_sid() method which will be required in PHP 9.0
+[Method: GET, Route: login]
+in SYSTEMPATH\Session\Handlers\BaseHandler.php on line 24.
+ 1 SYSTEMPATH\Session\Handlers\BaseHandler.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Class CodeIgniter\\Session\\Handlers\\BaseHandler implementing SessionHandlerInterface is missing the create_sid() method which will be required in PHP 9.0', 'C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php', 24)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('CodeIgniter\\Session\\Handlers\\BaseHandler')
+ 5 SYSTEMPATH\Session\Handlers\FileHandler.php(23): CodeIgniter\Autoloader\Autoloader->loadClass('CodeIgniter\\Session\\Handlers\\BaseHandler')
+ 6 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\FileHandler.php')
+ 7 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\FileHandler.php')
+ 8 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('CodeIgniter\\Session\\Handlers\\FileHandler')
+ 9 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('CodeIgniter\\Session\\Handlers\\FileHandler')
+10 SYSTEMPATH\Config\Services.php(694): class_exists('CodeIgniter\\Session\\Handlers\\FileHandler')
+11 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+12 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+13 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+14 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+15 SYSTEMPATH\Config\BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('session', [])
+16 SYSTEMPATH\Common.php(1095): CodeIgniter\Config\BaseService::get('session')
+17 SYSTEMPATH\Common.php(1068): service('session')
+18 APPPATH\Views\auth\login.php(8): session()
+19 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\testprci\\app\\Views\\auth\\login.php')
+20 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+21 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/login', [], true)
+22 APPPATH\Controllers\Auth.php(9): view('auth/login')
+23 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Auth->index()
+24 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+25 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+26 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+27 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+28 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-30 05:51:45 --> ErrorException: Class CodeIgniter\Session\Handlers\BaseHandler implementing SessionHandlerInterface is missing the validateId() method which will be required in PHP 9.0
+[Method: GET, Route: login]
+in SYSTEMPATH\Session\Handlers\BaseHandler.php on line 24.
+ 1 SYSTEMPATH\Session\Handlers\BaseHandler.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Class CodeIgniter\\Session\\Handlers\\BaseHandler implementing SessionHandlerInterface is missing the validateId() method which will be required in PHP 9.0', 'C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php', 24)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('CodeIgniter\\Session\\Handlers\\BaseHandler')
+ 5 SYSTEMPATH\Session\Handlers\FileHandler.php(23): CodeIgniter\Autoloader\Autoloader->loadClass('CodeIgniter\\Session\\Handlers\\BaseHandler')
+ 6 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\FileHandler.php')
+ 7 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\FileHandler.php')
+ 8 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('CodeIgniter\\Session\\Handlers\\FileHandler')
+ 9 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('CodeIgniter\\Session\\Handlers\\FileHandler')
+10 SYSTEMPATH\Config\Services.php(694): class_exists('CodeIgniter\\Session\\Handlers\\FileHandler')
+11 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+12 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+13 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+14 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+15 SYSTEMPATH\Config\BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('session', [])
+16 SYSTEMPATH\Common.php(1095): CodeIgniter\Config\BaseService::get('session')
+17 SYSTEMPATH\Common.php(1068): service('session')
+18 APPPATH\Views\auth\login.php(8): session()
+19 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\testprci\\app\\Views\\auth\\login.php')
+20 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+21 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/login', [], true)
+22 APPPATH\Controllers\Auth.php(9): view('auth/login')
+23 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Auth->index()
+24 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+25 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+26 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+27 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+28 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-30 05:51:47 --> ErrorException: Class CodeIgniter\Session\Handlers\BaseHandler implementing SessionHandlerInterface is missing the validateId() method which will be required in PHP 9.0
+[Method: GET, Route: login]
+in SYSTEMPATH\Session\Handlers\BaseHandler.php on line 24.
+ 1 SYSTEMPATH\Session\Handlers\BaseHandler.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Class CodeIgniter\\Session\\Handlers\\BaseHandler implementing SessionHandlerInterface is missing the validateId() method which will be required in PHP 9.0', 'C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php', 24)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('CodeIgniter\\Session\\Handlers\\BaseHandler')
+ 5 SYSTEMPATH\Session\Handlers\FileHandler.php(23): CodeIgniter\Autoloader\Autoloader->loadClass('CodeIgniter\\Session\\Handlers\\BaseHandler')
+ 6 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\FileHandler.php')
+ 7 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\FileHandler.php')
+ 8 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('CodeIgniter\\Session\\Handlers\\FileHandler')
+ 9 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('CodeIgniter\\Session\\Handlers\\FileHandler')
+10 SYSTEMPATH\Config\Services.php(694): class_exists('CodeIgniter\\Session\\Handlers\\FileHandler')
+11 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+12 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+13 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+14 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+15 SYSTEMPATH\Config\BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('session', [])
+16 SYSTEMPATH\Common.php(1095): CodeIgniter\Config\BaseService::get('session')
+17 SYSTEMPATH\Common.php(1068): service('session')
+18 APPPATH\Views\auth\login.php(8): session()
+19 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\testprci\\app\\Views\\auth\\login.php')
+20 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+21 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/login', [], true)
+22 APPPATH\Controllers\Auth.php(9): view('auth/login')
+23 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Auth->index()
+24 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+25 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+26 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+27 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+28 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-30 05:51:48 --> ErrorException: Class CodeIgniter\Session\Handlers\BaseHandler implementing SessionHandlerInterface is missing the validateId() method which will be required in PHP 9.0
+[Method: GET, Route: login]
+in SYSTEMPATH\Session\Handlers\BaseHandler.php on line 24.
+ 1 SYSTEMPATH\Session\Handlers\BaseHandler.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Class CodeIgniter\\Session\\Handlers\\BaseHandler implementing SessionHandlerInterface is missing the validateId() method which will be required in PHP 9.0', 'C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php', 24)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\BaseHandler.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('CodeIgniter\\Session\\Handlers\\BaseHandler')
+ 5 SYSTEMPATH\Session\Handlers\FileHandler.php(23): CodeIgniter\Autoloader\Autoloader->loadClass('CodeIgniter\\Session\\Handlers\\BaseHandler')
+ 6 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\FileHandler.php')
+ 7 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\testprci\\system\\Session\\Handlers\\FileHandler.php')
+ 8 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('CodeIgniter\\Session\\Handlers\\FileHandler')
+ 9 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('CodeIgniter\\Session\\Handlers\\FileHandler')
+10 SYSTEMPATH\Config\Services.php(694): class_exists('CodeIgniter\\Session\\Handlers\\FileHandler')
+11 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+12 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+13 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+14 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+15 SYSTEMPATH\Config\BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('session', [])
+16 SYSTEMPATH\Common.php(1095): CodeIgniter\Config\BaseService::get('session')
+17 SYSTEMPATH\Common.php(1068): service('session')
+18 APPPATH\Views\auth\login.php(8): session()
+19 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\testprci\\app\\Views\\auth\\login.php')
+20 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+21 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/login', [], true)
+22 APPPATH\Controllers\Auth.php(9): view('auth/login')
+23 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Auth->index()
+24 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+25 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+26 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+27 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+28 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-11-30 05:53:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 05:53:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:05:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:05:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:07:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:09:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:10:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:10:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:10:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:10:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:10:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:11:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:11:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:11:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:11:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:11:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:11:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:15:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:15:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:15:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:15:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:15:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:15:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:16:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:16:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:16:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:16:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:16:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:18:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:18:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:20:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:21:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:22:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 06:22:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:24:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:24:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:24:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:24:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:24:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:24:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:24:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:25:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:25:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:25:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:25:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:25:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 07:46:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:01:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:01:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:01:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:01:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:01:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:19:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:19:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:19:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-30 08:19:17 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/menu.php"
+[Method: GET, Route: welcome]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('partials/menu.php')
+ 2 SYSTEMPATH\View\View.php(490): CodeIgniter\View\View->render('partials/menu', null, true)
+ 3 APPPATH\Views\welcome.php(7): CodeIgniter\View\View->include('partials/menu')
+ 4 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\testprci\\app\\Views\\welcome.php')
+ 5 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('welcome', [], true)
+ 7 APPPATH\Controllers\Auth.php(44): view('welcome')
+ 8 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Auth->welcome()
+ 9 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+10 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-11-30 08:21:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-30 08:21:11 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/menu.php"
+[Method: GET, Route: welcome]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('partials/menu.php')
+ 2 SYSTEMPATH\View\View.php(490): CodeIgniter\View\View->render('partials/menu', null, true)
+ 3 APPPATH\Views\welcome.php(7): CodeIgniter\View\View->include('partials/menu')
+ 4 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\testprci\\app\\Views\\welcome.php')
+ 5 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('welcome', [], true)
+ 7 APPPATH\Controllers\Auth.php(44): view('welcome')
+ 8 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Auth->welcome()
+ 9 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+10 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-11-30 08:21:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-30 08:21:13 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/menu.php"
+[Method: GET, Route: welcome]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('partials/menu.php')
+ 2 SYSTEMPATH\View\View.php(490): CodeIgniter\View\View->render('partials/menu', null, true)
+ 3 APPPATH\Views\welcome.php(7): CodeIgniter\View\View->include('partials/menu')
+ 4 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\testprci\\app\\Views\\welcome.php')
+ 5 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('welcome', [], true)
+ 7 APPPATH\Controllers\Auth.php(44): view('welcome')
+ 8 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Auth->welcome()
+ 9 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+10 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-11-30 08:22:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:22:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:22:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:22:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:23:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:23:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:23:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:23:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:23:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:23:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:24:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-30 08:24:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
